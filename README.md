@@ -1,7 +1,9 @@
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natálie Kikoťová - Homepage</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -16,56 +18,54 @@
     --rule: #7fa39a;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; background: var(--bg); }
   body {
     font-family: "Inter", "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif;
     background: var(--bg); color: var(--text);
-    line-height: 1.9; font-size: 1.05rem;
+    line-height: 1.85; font-size: 1.02rem;
+    width: 100%; max-width: none; margin: 0; padding: 0;
   }
+  body > header:not(.hero), body > .site-header, body > .wrapper > header { display: none !important; }
+  h1, h2, h3 { border: none !important; }
+
   a { color: var(--accent); text-decoration: none; border-bottom: 1px solid transparent; word-break: break-word; }
   a:hover { color: var(--white); border-bottom-color: var(--white); }
   strong { color: var(--white); font-weight: 600; }
 
   .hero {
-    height: 280px; width: 100%;
+    height: 260px; width: 100%;
     background-color: var(--bg);
-    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='280' viewBox='0 0 1600 280'><g stroke='%232a645b' stroke-width='1.2' fill='none'><line x1='760' y1='0' x2='1060' y2='210'/><line x1='1180' y1='0' x2='880' y2='190'/><line x1='1230' y1='0' x2='1420' y2='270'/><line x1='340' y1='160' x2='540' y2='270'/><line x1='1500' y1='140' x2='1600' y2='120'/></g></svg>");
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='260' viewBox='0 0 1600 260'><g stroke='%232a645b' stroke-width='1.2' fill='none'><line x1='760' y1='0' x2='1060' y2='210'/><line x1='1180' y1='0' x2='880' y2='190'/><line x1='1230' y1='0' x2='1420' y2='250'/><line x1='340' y1='140' x2='540' y2='250'/><line x1='1500' y1='120' x2='1600' y2='100'/></g></svg>");
     background-size: cover; background-position: center;
-    display: flex; align-items: flex-end; justify-content: center; padding-bottom: 2.2rem;
+    display: flex; align-items: flex-end; justify-content: center; padding-bottom: 2rem;
   }
-  .hero h1 { color: var(--white); font-size: 1.1rem; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; }
+  .hero h1 { color: var(--white); font-size: 1.05rem; font-weight: 600; letter-spacing: .28em; text-transform: uppercase; }
 
-  .sidebar {
-    position: fixed; top: 300px; left: 0; width: 400px; padding-left: 48px;
-  }
+  .sidebar { position: fixed; top: 290px; left: 0; width: 300px; padding-left: 32px; }
   .sidebar a {
-    display: block; text-align: right; padding: 1.5rem 0 .5rem;
-    font-size: .8rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase;
-    color: var(--muted); border-bottom: none; position: relative; line-height: 1.4;
-    margin-bottom: .55rem;
+    display: block; text-align: right; padding: 1.3rem 0 .4rem;
+    font-size: .75rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+    color: var(--muted); border-bottom: none; line-height: 1.4; margin-bottom: .45rem;
   }
-  .sidebar a::after {
-    content: ""; display: block; height: 3px; background: var(--rule);
-    margin-top: 1.1rem; opacity: .75;
-  }
-  .sidebar a:hover { color: var(--white); }
-  .sidebar a.active { color: var(--white); }
+  .sidebar a::after { content: ""; display: block; height: 3px; background: var(--rule); margin-top: 1rem; opacity: .75; }
+  .sidebar a:hover, .sidebar a.active { color: var(--white); }
   .sidebar a.active::after { background: var(--accent); opacity: 1; }
 
-  main { margin-left: 520px; max-width: 1000px; padding: 2rem 3rem 6rem 0; }
-  section { padding: 2rem 0 5rem; scroll-margin-top: 20px; }
-  h2 { color: var(--white); font-size: 2.6rem; font-weight: 700; line-height: 1.2; margin-bottom: 2.2rem; }
-  h3 { color: var(--white); font-size: 1.15rem; font-weight: 600; margin: 2.4rem 0 1rem; letter-spacing: .02em; }
+  main { margin-left: 360px; padding: 1.5rem 4vw 6rem 0; width: auto; max-width: none; }
+  section { padding: 2rem 0 4.5rem; scroll-margin-top: 20px; }
+  h2 { color: var(--white); font-size: 2.4rem; font-weight: 700; line-height: 1.2; margin-bottom: 2rem; }
+  h3 { color: var(--white); font-size: 1.1rem; font-weight: 600; margin: 2.2rem 0 1rem; letter-spacing: .02em; }
   p { margin-bottom: 1.2rem; }
 
   .bio { display: flex; gap: 3rem; align-items: flex-start; }
-  .bio .text { flex: 1 1 auto; text-align: justify; }
+  .bio .text { flex: 1 1 0; min-width: 0; text-align: justify; }
   .bio .photo {
-    flex: 0 0 300px; width: 300px; height: 380px; object-fit: cover;
+    flex: 0 0 clamp(200px, 26%, 340px); width: clamp(200px, 26%, 340px);
+    aspect-ratio: 4 / 5; height: auto; object-fit: cover;
     background: var(--bg-line); border-radius: 2px;
   }
 
-  .entry { margin-bottom: 1.5rem; padding-left: 1.1rem; border-left: 3px solid var(--bg-line); }
+  .entry { margin-bottom: 1.4rem; padding-left: 1.1rem; border-left: 3px solid var(--bg-line); }
   .entry:hover { border-left-color: var(--accent); }
   .note { color: var(--muted); font-size: .9rem; }
   ul { list-style: none; margin: 0 0 1.5rem; }
@@ -75,13 +75,13 @@
   .channels a {
     border: 2px solid var(--accent); color: var(--accent);
     padding: .5rem 1.3rem; border-radius: 2px; font-weight: 600;
-    font-size: .85rem; letter-spacing: .14em; text-transform: uppercase;
+    font-size: .82rem; letter-spacing: .14em; text-transform: uppercase;
   }
   .channels a:hover { background: var(--accent); color: var(--bg); }
 
-  footer { margin-left: 520px; padding: 0 0 3rem; color: var(--muted); font-size: .85rem; }
+  footer { margin-left: 360px; padding: 0 0 3rem; color: var(--muted); font-size: .85rem; }
 
-  @media (max-width: 1000px) {
+  @media (max-width: 900px) {
     .sidebar {
       position: sticky; top: 0; width: 100%; padding: .8rem 1rem; z-index: 10;
       background: var(--bg); display: flex; flex-wrap: wrap; justify-content: center; gap: .2rem 1.2rem;
@@ -89,12 +89,12 @@
     }
     .sidebar a { padding: .4rem 0; margin: 0; text-align: center; }
     .sidebar a::after { margin-top: .4rem; height: 2px; }
-    .hero { height: 180px; }
+    .hero { height: 160px; }
     main { margin-left: 0; padding: 1rem 1.4rem 4rem; }
     footer { margin-left: 0; padding: 0 1.4rem 3rem; }
     .bio { flex-direction: column-reverse; }
     .bio .photo { width: 100%; max-width: 320px; flex: none; }
-    h2 { font-size: 2rem; }
+    h2 { font-size: 1.9rem; }
   }
 </style>
 </head>
