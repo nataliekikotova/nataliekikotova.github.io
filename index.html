@@ -88,6 +88,26 @@
   ul { list-style: none; margin: 0 0 1.5rem; }
   li::before { content: "—"; color: var(--c); margin-right: .7rem; }
 
+  /* Video preview */
+  .video {
+    position: relative; display: block; max-width: 640px;
+    aspect-ratio: 16 / 9; overflow: hidden; border-radius: 4px;
+    border: none; background: #000; margin-top: .5rem;
+  }
+  .video img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .2s; }
+  .video:hover img { opacity: .8; }
+  .video .play {
+    position: absolute; top: 50%; left: 50%; width: 76px; height: 54px;
+    transform: translate(-50%, -50%); background: var(--c); border-radius: 14px;
+  }
+  .video .play::after {
+    content: ""; position: absolute; top: 50%; left: 50%;
+    transform: translate(-30%, -50%);
+    border-style: solid; border-width: 11px 0 11px 19px;
+    border-color: transparent transparent transparent var(--bg);
+  }
+  .video-caption { color: var(--muted); font-size: .88rem; margin-top: .6rem; }
+
   .channels { display: flex; flex-wrap: wrap; gap: .8rem; margin-top: 1rem; }
   .channels a {
     border: 2px solid var(--c); color: var(--c);
@@ -186,6 +206,13 @@
   <div class="entry">Social Media content creator and volunteer for Soapbox Science Tübingen</div>
   <div class="entry">Volunteer at science communication events such as Science fair, European Day of Languages or Researchers’ night</div>
   <div class="entry">Content creator on Instagram <a href="https://www.instagram.com/mozek.strucne/">@mozek.strucne</a> focused on neuroscience; introducing research about the brain to general audiences</div>
+
+  <h3>Video</h3>
+  <a class="video" href="https://www.youtube.com/watch?v=X-hL8RBCcCU" target="_blank" rel="noopener" aria-label="Watch the video on YouTube">
+    <img src="https://img.youtube.com/vi/X-hL8RBCcCU/hqdefault.jpg" alt="YouTube video preview">
+    <span class="play"></span>
+  </a>
+  <p class="video-caption">Click to watch on YouTube</p>
 </section>
 
 <section id="contact" style="--c: var(--lilac)">
