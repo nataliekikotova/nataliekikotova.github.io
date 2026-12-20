@@ -65,12 +65,21 @@
   h3 { color: var(--white); font-size: 1.1rem; font-weight: 600; margin: 2.2rem 0 1rem; letter-spacing: .02em; }
   p { margin-bottom: 1.2rem; }
 
-  .bio { display: flex; gap: 3.5rem; align-items: flex-start; }
-  .bio .text { flex: 1 1 0; min-width: 0; text-align: justify; }
-  .bio .photo {
-    flex: 0 0 clamp(260px, 32%, 420px); width: clamp(260px, 32%, 420px);
-    aspect-ratio: 4 / 5; height: auto; object-fit: cover;
+  /* Bio: photo nested in the text */
+  .bio { display: flow-root; text-align: justify; }
+  .bio figure {
+    float: right;
+    width: clamp(260px, 34%, 440px);
+    margin: .4rem 0 1rem 2.6rem;
+  }
+  .bio figure img {
+    display: block; width: 100%; height: auto;
+    aspect-ratio: 4 / 5; object-fit: cover;
     background: var(--bg-line); border-radius: 3px;
+  }
+  .bio figcaption {
+    text-align: right; color: var(--muted);
+    font-size: .85rem; line-height: 1.4; margin-top: .6rem;
   }
 
   .entry { margin-bottom: 1.4rem; padding-left: 1.1rem; border-left: 3px solid var(--bg-line); max-width: 780px; }
@@ -99,8 +108,7 @@
     .sidebar a::after { margin-top: .4rem; height: 2px; }
     main { margin-left: 0; padding: 1rem 1.4rem 4rem; max-width: none; }
     footer { margin-left: 0; padding: 0 1.4rem 3rem; }
-    .bio { flex-direction: column-reverse; }
-    .bio .photo { width: 100%; max-width: 360px; flex: none; }
+    .bio figure { float: none; width: 100%; max-width: 360px; margin: 0 auto 1.5rem; }
     h2 { font-size: 1.9rem; }
   }
 </style>
@@ -120,12 +128,13 @@
 <section id="bio" style="--c: var(--mint)">
   <h2>Bio</h2>
   <div class="bio">
-    <div class="text">
-      <p>Hi, I'm Natalie! I'm a research assistant at the <strong>Sainsbury Wellcome Centre</strong> at University College London, working in Sonja Hofer's group, where I investigate predictive processing in the mouse visual cortex.</p>
-      <p>I first got involved in research in high school, when I joined the lab of Katerina Chladkova and investigated how regional dialect and foreign accent affect how we choose friends. In the same group, I went on to investigate how the brain processes emotion in speech, and I collaborated on projects that used EEG and fNIRS to study language acquisition and development in infants and young children. Working at the border of developmental psychology and cognitive neuroscience motivated me to understand the brain on a deeper level, across its different levels of complexity.</p>
-      <p>After moving to Germany to study Neuroscience at the University of Tübingen, I joined the Schwarz lab to work on mouse models and study how the brain integrates tactile perception with movement, and the predictive mechanisms that shape how the brain receives and processes information during motor behavior. After graduating, I moved to London to continue investigating the predictive mechanisms that govern brain function, with the aim of extending my training in systems neuroscience and mouse models. I'm interested in bridging basic animal research and human studies to gain a complex understanding of brain function in health and disease – I believe interdisciplinary research and collaboration is the way to achieve that!</p>
-    </div>
-    <img class="photo" src="photo.png" alt="Portrait of Natálie Kikoťová">
+    <figure>
+      <img src="photo.png" alt="Portrait of Natálie Kikoťová">
+      <figcaption>Photo by Eva Hoffmann</figcaption>
+    </figure>
+    <p>Hi, I'm Natalie! I'm a research assistant at the <strong>Sainsbury Wellcome Centre</strong> at University College London, working in Sonja Hofer's group, where I investigate predictive processing in the mouse visual cortex.</p>
+    <p>I first got involved in research in high school, when I joined the lab of Katerina Chladkova and investigated how regional dialect and foreign accent affect how we choose friends. In the same group, I went on to investigate how the brain processes emotion in speech, and I collaborated on projects that used EEG and fNIRS to study language acquisition and development in infants and young children. Working at the border of developmental psychology and cognitive neuroscience motivated me to understand the brain on a deeper level, across its different levels of complexity.</p>
+    <p>After moving to Germany to study Neuroscience at the University of Tübingen, I joined the Schwarz lab to work on mouse models and study how the brain integrates tactile perception with movement, and the predictive mechanisms that shape how the brain receives and processes information during motor behavior. After graduating, I moved to London to continue investigating the predictive mechanisms that govern brain function, with the aim of extending my training in systems neuroscience and mouse models. I'm interested in bridging basic animal research and human studies to gain a complex understanding of brain function in health and disease – I believe interdisciplinary research and collaboration is the way to achieve that!</p>
   </div>
 </section>
 
