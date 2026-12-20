@@ -88,6 +88,26 @@
   ul { list-style: none; margin: 0 0 1.5rem; }
   li::before { content: "—"; color: var(--c); margin-right: .7rem; }
 
+  /* Instagram card */
+  .insta {
+    display: flex; align-items: center; gap: 1.2rem; max-width: 640px;
+    padding: 1.2rem 1.4rem; margin-top: 1rem;
+    border: 2px solid var(--bg-line); border-radius: 6px;
+    background: rgba(255,255,255,.04); color: var(--text);
+  }
+  .insta:hover { border-color: var(--c); color: var(--text); }
+  .insta .logo {
+    flex: 0 0 56px; height: 56px; border-radius: 14px;
+    background: var(--c); display: flex; align-items: center; justify-content: center;
+  }
+  .insta .logo::before {
+    content: ""; width: 26px; height: 26px; border: 3px solid var(--bg);
+    border-radius: 8px;
+  }
+  .insta strong { display: block; font-size: 1.05rem; }
+  .insta span.sub { font-size: .9rem; color: var(--muted); }
+  .insta-img { display: block; max-width: 640px; width: 100%; border-radius: 6px; margin-bottom: .8rem; }
+
   /* Video preview */
   .video {
     position: relative; display: block; max-width: 640px;
@@ -201,17 +221,32 @@
   <div class="entry">Presenter. The brain as a filter: Why we don’t feel every touch. Brain Awareness Week, Czech Academy of Sciences. March 2026. <a href="https://www.tydenmozku.cz/program/akce?id=470&amp;a=mozek-jako-filtr-proc-pri-pohybu-necitime-kazdy-dotek">Abstract</a></div>
   <div class="entry">Panelist, live debate. Labyrinth of communication. Czech Academy of Sciences Podcast, Academia Film Olomouc. May 2026. <a href="https://open.spotify.com/episode/64tJtSfYL252PXHAlXEXqF">Podcast in Czech</a></div>
   <div class="entry">Panelist, live debate. How emotions and touch shape communication. Zeptej se vědce! (Ask a Scientist!) Prague, Czech Republic. May 2026.</div>
-  <a class="video" href="https://www.youtube.com/watch?v=X-hL8RBCcCU" target="_blank" rel="noopener" aria-label="Watch the video on YouTube">
-    <img src="https://img.youtube.com/vi/X-hL8RBCcCU/maxresdefault.jpg"
-     onerror="this.onerror=null; this.src='https://img.youtube.com/vi/X-hL8RBCcCU/hqdefault.jpg'"
-     alt="YouTube video preview">
-    <span class="play"></span>
-  </a>
+
   <h3>Science communication</h3>
   <div class="entry">Social Media content creator and volunteer for Soapbox Science Tübingen</div>
   <div class="entry">Volunteer at science communication events such as Science fair, European Day of Languages or Researchers’ night</div>
   <div class="entry">Content creator on Instagram <a href="https://www.instagram.com/mozek.strucne/">@mozek.strucne</a> focused on neuroscience; introducing research about the brain to general audiences</div>
 
+  <h3>Instagram</h3>
+  <!-- Optional: upload a profile screenshot as insta.png and remove the comment marks around the next line
+  <img class="insta-img" src="insta.png" alt="Preview of @mozek.strucne on Instagram">
+  -->
+  <a class="insta" href="https://www.instagram.com/mozek.strucne/" target="_blank" rel="noopener">
+    <span class="logo"></span>
+    <span>
+      <strong>@mozek.strucne</strong>
+      <span class="sub">Neuroscience for general audiences (in Czech) · Open on Instagram</span>
+    </span>
+  </a>
+
+  <h3>Video</h3>
+  <a class="video" href="https://www.youtube.com/watch?v=X-hL8RBCcCU" target="_blank" rel="noopener" aria-label="Watch the video on YouTube">
+    <img src="https://img.youtube.com/vi/X-hL8RBCcCU/maxresdefault.jpg"
+         onerror="this.onerror=null; this.src='https://img.youtube.com/vi/X-hL8RBCcCU/hqdefault.jpg'"
+         alt="YouTube video preview">
+    <span class="play"></span>
+  </a>
+  <p class="video-caption">Click to watch on YouTube</p>
 </section>
 
 <section id="contact" style="--c: var(--lilac)">
